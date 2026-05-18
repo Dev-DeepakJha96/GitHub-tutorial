@@ -10,3 +10,7 @@ function table(table){
 function testingstash(){
     console.log('is it worked!');
 }
+
+function testBranch(){
+    console.log('this is the code of features test');
+}
