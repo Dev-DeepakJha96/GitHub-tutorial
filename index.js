@@ -14,3 +14,7 @@ function testingstash(){
 function testBranch(){
     console.log('this is the code of features test');
 }
+function collab () {
+    console.log("Hey i am a new contributor in this project")
+}
+collab();
