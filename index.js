@@ -7,3 +7,6 @@ function table(table){
         console.log(`${table} * ${i} = ${table * i}`);
     }
 }
+function testingstash(){
+    console.log('is it worked!');
+}
