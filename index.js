@@ -1,9 +1,9 @@
 const name = "dhruv and deepak"; 
 console.log(name);
 
-function table(table){
-    const table = table ;
-    for(let i = 0; i<=10; I++){
+function table(EnteredTableValue){
+    const table = EnteredTableValue;
+    for(let i = 0; i<=10; i++){
         console.log(`${table} * ${i} = ${table * i}`);
     }
 }
