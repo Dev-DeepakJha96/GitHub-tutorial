@@ -1,4 +1,5 @@
 const name = "dhruv and deepak"; 
+const age = "22";
 console.log(name);
 
 function table(EnteredTableValue){
