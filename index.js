@@ -1,5 +1,6 @@
 const name = "dhruv and deepak"; 
 const age = "22";
+const skills = "web dev";
 console.log(name);
 
 function table(EnteredTableValue){
